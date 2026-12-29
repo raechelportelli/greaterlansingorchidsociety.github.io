@@ -169,7 +169,8 @@ ul {
         align-items: center;
     }
 
-    .nav__link {
+    /* .nav prefix so this beats the base .nav__link { display: block } further down */
+    .nav .nav__link {
         display: inline-flex;
         align-items: center;
         min-height: var(--nav-height, var(--header-height, 3.5rem));
